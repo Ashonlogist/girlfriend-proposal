@@ -1,0 +1,69 @@
+<svg viewBox="-80 -100 160 240" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="aura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff3300" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#ff6600" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#ff0000" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <!-- Explosive aura -->
+  <circle cx="0" cy="10" r="100" fill="url(#aura)"/>
+  <circle cx="0" cy="10" r="70" fill="none" stroke="#ff4400" stroke-width="2" opacity="0.4"/>
+  <circle cx="0" cy="10" r="85" fill="none" stroke="#ff6600" stroke-width="1" opacity="0.3"/>
+  <ellipse cx="0" cy="115" rx="45" ry="8" fill="rgba(0,0,0,0.1)"/>
+  <!-- Legs -->
+  <rect x="-14" y="82" width="12" height="28" rx="6" fill="#C68642"/>
+  <rect x="2" y="82" width="12" height="28" rx="6" fill="#C68642"/>
+  <rect x="-16" y="106" width="16" height="10" rx="5" fill="#2d2d2d"/>
+  <rect x="0" y="106" width="16" height="10" rx="5" fill="#2d2d2d"/>
+  <rect x="-24" y="36" width="48" height="48" rx="16" fill="#6366f1"/>
+  <g transform="translate(0,60) scale(0.4)"><path d="M0,-8 C-8,-20 -24,-8 -12,6 C-6,12 0,18 0,18 C0,18 6,12 12,6 C24,-8 8,-20 0,-8Z" fill="#ff6b8a" opacity="0.8"/></g>
+  <!-- Fist raised -->
+  <path d="M-24,44 Q-38,30 -42,20" fill="none" stroke="#C68642" stroke-width="10" stroke-linecap="round"/>
+  <path d="M24,44 Q36,30 40,20" fill="none" stroke="#C68642" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="-42" cy="18" r="9" fill="#C68642"/>
+  <circle cx="40" cy="18" r="9" fill="#C68642"/>
+  <!-- Afro flowing upward -->
+  <ellipse cx="0" cy="-48" rx="56" ry="50" fill="#1a1a1a"/>
+  <circle cx="-32" cy="-32" r="22" fill="#222"/>
+  <circle cx="32" cy="-32" r="22" fill="#222"/>
+  <circle cx="0" cy="-68" rx="32" ry="26" fill="#111"/>
+  <ellipse cx="0" cy="-80" rx="20" ry="12" fill="#1a1a1a" opacity="0.8"/>
+  <circle cx="0" cy="-4" r="36" fill="#C68642"/>
+  <!-- Glowing eyes -->
+  <ellipse cx="-12" cy="-6" rx="8" ry="6" fill="#ffffcc" filter="url(#glow)"/>
+  <ellipse cx="12" cy="-6" rx="8" ry="6" fill="#ffffcc" filter="url(#glow)"/>
+  <circle cx="-10" cy="-5" r="4" fill="#ff4400"/>
+  <circle cx="10" cy="-5" r="4" fill="#ff4400"/>
+  <circle cx="-8" cy="-7" r="1.5" fill="white"/>
+  <circle cx="12" cy="-7" r="1.5" fill="white"/>
+  <!-- Angry eyebrows -->
+  <path d="M-20,-14 Q-12,-24 -4,-18" fill="none" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round"/>
+  <path d="M4,-18 Q12,-24 20,-14" fill="none" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round"/>
+  <path d="M-1,2 Q0,5 1,2" fill="none" stroke="#a06830" stroke-width="1.5" stroke-linecap="round"/>
+  <ellipse cx="-26" cy="5" rx="9" ry="5" fill="#ff4444" opacity="0.8"/>
+  <ellipse cx="26" cy="5" rx="9" ry="5" fill="#ff4444" opacity="0.8"/>
+  <!-- Explosive mouth -->
+  <path d="M-12,12 Q0,18 12,12" fill="none" stroke="#8B4513" stroke-width="3" stroke-linecap="round"/>
+  <ellipse cx="-34" cy="-3" rx="5" ry="7" fill="#C68642"/>
+  <ellipse cx="-34" cy="-3" rx="2.5" ry="4" fill="#b5753a"/>
+  <ellipse cx="34" cy="-3" rx="5" ry="7" fill="#C68642"/>
+  <ellipse cx="34" cy="-3" rx="2.5" ry="4" fill="#b5753a"/>
+  <!-- Sparkles -->
+  <polygon points="0,-88 4,-78 12,-78 6,-72 8,-62 0,-67 -8,-62 -6,-72 -12,-78 -4,-78" fill="#FFD700" filter="url(#glow)"/>
+  <polygon points="55,-20 58,-16 62,-16 59,-12 60,-8 55,-11 50,-8 51,-12 48,-16 52,-16" fill="#FFD700"/>
+  <polygon points="-55,-20 -52,-16 -48,-16 -51,-12 -50,-8 -55,-11 -60,-8 -59,-12 -62,-16 -58,-16" fill="#FFD700"/>
+  <!-- Chains breaking -->
+  <g opacity="0.6">
+    <path d="M-50,20 Q-55,15 -50,10" fill="none" stroke="#888" stroke-width="3" stroke-linecap="round"/>
+    <path d="M-48,18 Q-43,13 -48,8" fill="none" stroke="#888" stroke-width="3" stroke-linecap="round"/>
+    <path d="M50,20 Q55,15 50,10" fill="none" stroke="#888" stroke-width="3" stroke-linecap="round"/>
+    <path d="M48,18 Q43,13 48,8" fill="none" stroke="#888" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <text x="0" y="-95" text-anchor="middle" font-size="16" fill="#ff4444" font-weight="bold">{"\u2764\uFE0F"}</text>
+  <g opacity="0"><rect x="45" y="-60" width="32" height="24" rx="12" fill="white" stroke="#ff4444" stroke-width="1.5"/></g>
+</svg>
